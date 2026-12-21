@@ -1,0 +1,22 @@
+{
+  "0": {
+    "label": "Middle Class Family Shoppers",
+    "summary": "Balanced household spending with steady store and deal-driven purchases.",
+    "action": "Promote bundle deals, family packs, and free-shipping thresholds."
+  },
+  "1": {
+    "label": "Premium Family Shoppers",
+    "summary": "Higher-income households with strong multi-category and catalog spending.",
+    "action": "Offer VIP family perks, early access to seasonal launches, and loyalty rewards."
+  },
+  "2": {
+    "label": "Digital Browsers",
+    "summary": "High web visits and online engagement with lighter overall cart totals.",
+    "action": "Run retargeting nudges, abandoned-cart incentives, and flash web promos."
+  },
+  "3": {
+    "label": "Best / High Valued Singles",
+    "summary": "Top-tier individual spenders with strong recency and specialty item demand.",
+    "action": "Prioritize exclusive drops, concierge recommendations, and high-margin upsells."
+  }
+}
