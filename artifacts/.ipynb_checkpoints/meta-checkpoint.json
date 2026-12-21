@@ -1,0 +1,24 @@
+{
+  "reference_date": "2014-06-29T00:00:00",
+  "num_cols": [
+    "Income",
+    "Recency",
+    "NumDealsPurchases",
+    "NumWebPurchases",
+    "NumCatalogPurchases",
+    "NumStorePurchases",
+    "NumWebVisitsMonth",
+    "Complain",
+    "Response",
+    "Age",
+    "Customer_Tenure_Days",
+    "Total_Spending",
+    "Total_Children"
+  ],
+  "cat_cols": [
+    "Education",
+    "Living_With"
+  ],
+  "n_clusters": 4,
+  "linkage": "ward"
+}
